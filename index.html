@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ati & Kata</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Allura&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+height:100vh;
+background:url('./background.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:'Playfair Display',serif;
+}
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.38);
+backdrop-filter:blur(18px);
+}
+
+.text{
+position:relative;
+color:white;
+text-align:center;
+}
+
+.text small{
+letter-spacing:.45em;
+font-size:.9rem;
+display:block;
+margin-bottom:1.5rem;
+}
+
+.text .date{
+font-size:2.3rem;
+letter-spacing:.35em;
+margin-bottom:1.3rem;
+}
+
+.text .names{
+font-family:'Allura',cursive;
+font-size:3.8rem;
+margin-bottom:1.6rem;
+}
+
+.text .note{
+font-style:italic;
+letter-spacing:.15em;
+font-size:1.05rem;
+margin-bottom:1.8rem;
+opacity:.9;
+}
+
+.text .location{
+letter-spacing:.4em;
+font-size:.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="text">
+<small>SAVE OUR DATE</small>
+<div class="date">2026 · AUGUST 6</div>
+<div class="names">Ati & Kata</div>
+<div class="note">Meghívó hamarosan</div>
+<div class="location">VILLA BOGART · HUNGARY</div>
+</div>
+
+</body>
+</html>
